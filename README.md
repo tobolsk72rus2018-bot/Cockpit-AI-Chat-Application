@@ -1,0 +1,1 @@
+# Cockpit AI Chat Application
